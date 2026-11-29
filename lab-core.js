@@ -1,4 +1,3 @@
-/* Lab content (data). Calculations run in the browser. */
 (function(){
 var tools=[
  {
